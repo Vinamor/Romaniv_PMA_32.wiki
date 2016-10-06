@@ -1,1 +1,1 @@
-"C:\Users\ostap\Desktop\task.jpg"
+(C:\Users\ostap\Desktop\task.jpg)
