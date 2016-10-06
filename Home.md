@@ -1,1 +1,1 @@
-![alt](C:\Users\ostap\Desktop\task.jpg)w
+"C:\Users\ostap\Desktop\task.jpg"
