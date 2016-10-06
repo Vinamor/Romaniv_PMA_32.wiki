@@ -1,1 +1,1 @@
-(C:\Users\ostap\Desktop\task.jpg)
+d
