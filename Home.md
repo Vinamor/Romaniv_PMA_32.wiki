@@ -1,1 +1,1 @@
-![](https://vk.com/im?peers=18942654_c86&sel=41871388&z=photo41871388_438801257%2Fmail200833)
+![](https://pp.vk.me/c837425/v837425388/62e6/Y2StTF3OVxk.jpg)
